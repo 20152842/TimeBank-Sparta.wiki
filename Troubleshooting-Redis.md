@@ -1,1 +1,1 @@
-redis
+[Redis](https://github.com/TimeBank-Sparta/TimeBank/wiki/Troubleshooting-Redis)
