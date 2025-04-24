@@ -1,5 +1,6 @@
 ### - [테이블 명세서](https://www.notion.so/teamsparta/1ca2dc3ef5148049ba7cc3d34e2a7287)
 
+<hr>
 <p><strong>1. 사용자 테이블 (<code>users</code>)</strong></p>
 
 필드명 | 데이터 타입 | 설명
@@ -13,12 +14,6 @@ user_role | ENUM('ROLE_USER', 'ROLE_ADMIN') | 사용자 역할
 trust_score | FLOAT | 신뢰도 점수
 
 
-<!-- notionvc: 743df3b9-45e9-4b46-97f8-d820bc1d024e -->
-</body>
-</html>
-
-<html>
-<body>
 <h3><strong>2. 사용자 프로필 테이블 (<code>user_profiles</code>)</strong></h3>
 
 필드명 | 데이터 타입 | 설명
@@ -31,12 +26,6 @@ need_services | TEXT | 필요한 서비스 유형
 location | VARCHAR(255) | 위치 정보
 introduction | TEXT | 자기소개
 
-</body>
-</html>
-
-<html>
-<body>
-<hr>
 <h3><strong>3. 시간 포인트 관리 테이블 (<code>time_accounts</code>)</strong></h3>
 
 필드명 | 데이터 타입 | 설명
