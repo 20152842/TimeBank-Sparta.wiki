@@ -59,13 +59,6 @@ _(JMeter Plugins 또는 HTML 리포트 첨부)_
 
 ---
 
-## 📂 관련 자료
-- [테스트 계획 파일 (.jmx)](링크)
-- [전체 리포트 (HTML)](링크)
-- [관련 이슈 #123](https://github.com/your-org/project/issues/123)
-
----
-
 ## 🧠 회고
 - 성능 목표는 달성되었는가?
 - 향후 테스트 시 보완할 점은?
