@@ -29,14 +29,12 @@ trust_score | FLOAT | 신뢰도 점수
 -- | -- | --
 profile_id | BIGINT (PK) | 프로필 ID (기본키)
 user_id | BIGINT (FK) | 사용자 ID (외래키)
-nickname | VARCHAR(10) | 사용자 닉네임
+nickname | VARCHAR(10) | 사용자 닉네임ㅋㅋ
 help_services | TEXT | 제공 가능한 서비스 유형
 need_services | TEXT | 필요한 서비스 유형
 location | VARCHAR(255) | 위치 정보
 introduction | TEXT | 자기소개
 
-
-<!-- notionvc: c5800ad4-af1c-480c-b540-cd32f2965ba4 -->
 </body>
 </html>
 
