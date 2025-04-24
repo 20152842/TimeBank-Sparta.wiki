@@ -1,0 +1,1 @@
+- 테이블 명세(https://www.notion.so/teamsparta/1ca2dc3ef5148049ba7cc3d34e2a7287)
