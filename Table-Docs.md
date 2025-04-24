@@ -3,7 +3,7 @@
 
 <html>
 <body>
-<!--StartFragment--><hr>
+<hr>
 <p><strong>1. 사용자 테이블 (<code>users</code>)</strong></p>
 
 필드명 | 데이터 타입 | 설명
@@ -17,7 +17,7 @@ user_role | ENUM('ROLE_USER', 'ROLE_ADMIN') | 사용자 역할
 trust_score | FLOAT | 신뢰도 점수
 
 
-<!-- notionvc: 743df3b9-45e9-4b46-97f8-d820bc1d024e --><!--EndFragment-->
+<!-- notionvc: 743df3b9-45e9-4b46-97f8-d820bc1d024e -->
 </body>
 </html>
 
