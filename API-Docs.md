@@ -1,0 +1,1 @@
+- [API 명세서](https://www.notion.so/teamsparta/1cb2dc3ef51480b3ae81c6601e719339?v=1cb2dc3ef514815aa1a2000cf6956da8)
