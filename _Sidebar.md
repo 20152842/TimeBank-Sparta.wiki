@@ -13,6 +13,9 @@
 
 ## 🧩 기능 명세
 - [[주요 기능 소개|Features]]
+- [[기획서|Report]]
+- [[서비스 아키텍처|Service Architecture]]
+- [[테이블 명세서|Table-Docs]]
 - [[API 명세서|API-Docs]]
 - [[DB 설계|Database-Schema]]
 
