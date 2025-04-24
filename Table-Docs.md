@@ -23,7 +23,7 @@ trust_score | FLOAT | 신뢰도 점수
 
 <html>
 <body>
-<!--StartFragment--><h3><strong>2. 사용자 프로필 테이블 (<code>user_profiles</code>)</strong></h3>
+<h3><strong>2. 사용자 프로필 테이블 (<code>user_profiles</code>)</strong></h3>
 
 필드명 | 데이터 타입 | 설명
 -- | -- | --
@@ -36,13 +36,13 @@ location | VARCHAR(255) | 위치 정보
 introduction | TEXT | 자기소개
 
 
-<!-- notionvc: c5800ad4-af1c-480c-b540-cd32f2965ba4 --><!--EndFragment-->
+<!-- notionvc: c5800ad4-af1c-480c-b540-cd32f2965ba4 -->
 </body>
 </html>
 
 <html>
 <body>
-<!--StartFragment--><hr>
+<hr>
 <h3><strong>3. 시간 포인트 관리 테이블 (<code>time_accounts</code>)</strong></h3>
 
 필드명 | 데이터 타입 | 설명
@@ -55,13 +55,13 @@ held_points | INT | 임시 차감된 포인트
 
 
 <hr>
-<!-- notionvc: 124441c4-106f-4039-b732-1b880a12ec78 --><!--EndFragment-->
+<!-- notionvc: 124441c4-106f-4039-b732-1b880a12ec78 -->
 </body>
 </html>
 
 <html>
 <body>
-<!--StartFragment--><hr>
+<hr>
 <h3><strong>4. 포인트 거래 내역 테이블 (<code>point_transactions</code>)</strong></h3>
 
 필드명 | 데이터 타입 | 설명
@@ -75,13 +75,13 @@ related_transaction_id | BIGINT (FK, NULLABLE) | 관련 거래 ID
 
 
 <hr>
-<!-- notionvc: 59e415be-08c5-4a30-8a56-d972e3138c4f --><!--EndFragment-->
+<!-- notionvc: 59e415be-08c5-4a30-8a56-d972e3138c4f -->
 </body>
 </html>
 
 <html>
 <body>
-<!--StartFragment--><hr>
+<hr>
 <h3><strong>5. 도움 요청 글 테이블 (<code>help_requests</code>)</strong></h3>
 
 필드명 | 데이터 타입 | 설명
@@ -98,7 +98,7 @@ status | ENUM('OPEN', 'IN_PROGRESS', 'COMPLETED', 'CANCELLED') | 요청 상태
 
 
 <hr>
-<!-- notionvc: 5caf0987-8cc0-46a5-b69b-578129276297 --><!--EndFragment-->
+<!-- notionvc: 5caf0987-8cc0-46a5-b69b-578129276297 -->
 </body>
 </html>
 
@@ -106,7 +106,7 @@ status | ENUM('OPEN', 'IN_PROGRESS', 'COMPLETED', 'CANCELLED') | 요청 상태
 
 <html>
 <body>
-<!--StartFragment--><hr>
+<hr>
 <h3><strong>6. 서비스 신청자 테이블 (<code>helper</code>)</strong></h3>
 
 필드명 | 데이터 타입 | 설명
@@ -118,13 +118,13 @@ status | ENUM('APPLIED', 'ACCEPTED', 'DECLINED', 'CANCELLED') | 신청 상태
 
 
 <hr>
-<!-- notionvc: f252c545-4b70-4221-b39b-caead231e7f5 --><!--EndFragment-->
+<!-- notionvc: f252c545-4b70-4221-b39b-caead231e7f5 -->
 </body>
 </html>
 
 <html>
 <body>
-<!--StartFragment--><hr>
+<hr>
 <h3><strong>7. 서비스 실제 거래 테이블 (<code>help_trading</code>)</strong></h3>
 
 필드명 | 데이터 타입 | 설명
@@ -141,13 +141,13 @@ provider_approval | BOOLEAN | 제공자 확인 여부
 status | ENUM('IN_PROGRESS', 'COMPLETED', 'DISPUTED', 'CANCELLED') | 거래 상태
 
 
-<!-- notionvc: f79d2000-2339-4419-a60f-d064ad86bbd5 --><!--EndFragment-->
+<!-- notionvc: f79d2000-2339-4419-a60f-d064ad86bbd5 -->
 </body>
 </html>
 
 <html>
 <body>
-<!--StartFragment--><hr>
+<hr>
 <h3><strong>8. 리뷰 및 평점 테이블 (<code>reviews</code>)</strong></h3>
 
 필드명 | 데이터 타입 | 설명
@@ -161,13 +161,13 @@ comment | TEXT | 리뷰 내용
 
 
 <hr>
-<!-- notionvc: 75b87506-3036-4277-9f04-598e043d898e --><!--EndFragment-->
+<!-- notionvc: 75b87506-3036-4277-9f04-598e043d898e -->
 </body>
 </html>
 
 <html>
 <body>
-<!--StartFragment--><hr>
+<hr>
 <h3><strong>9. 알림 테이블 (<code>notifications</code>)</strong></h3>
 
 필드명 | 데이터 타입 | 설명
@@ -180,13 +180,13 @@ message | TEXT | 알림 메시지
 is_read | BOOLEAN | 읽음 여부
 
 
-<!-- notionvc: 2fc679f0-1ddd-45b7-a5ec-e7b09340296b --><!--EndFragment-->
+<!-- notionvc: 2fc679f0-1ddd-45b7-a5ec-e7b09340296b -->
 </body>
 </html>
 
 <html>
 <body>
-<!--StartFragment--><hr>
+<hr>
 <h2>📌 <strong>테이블 구조 요약</strong></h2>
 <h3><strong>1. 사용자 테이블 (<code>users</code>)</strong></h3>
 
@@ -201,6 +201,6 @@ user_role | ENUM('ROLE_USER', 'ROLE_ADMIN') | 사용자 역할
 trust_score | FLOAT | 신뢰도 점수
 
 
-<!-- notionvc: 87515001-a969-4699-9511-647d1394e398 --><!--EndFragment-->
+<!-- notionvc: 87515001-a969-4699-9511-647d1394e398 -->
 </body>
 </html>
