@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><hr>
+<!--StartFragment-->
 <h1>1️⃣ Time Bank</h1>
 <ul>
 <li>이번 프로젝트에서는 시간 자체를 화폐처럼 활용하여 서로 도움을 주고받는 신개념 플랫폼인 <strong>‘타임뱅크(Time Bank)’ 시스템</strong>을 개발하는 것이 목표입니다.</li>
@@ -744,22 +744,3 @@ git push origin v1.0.0
 </ul>
 </li>
 </ul>
-<hr>
-<h1>테이블 명세서</h1>
-<h3><strong>1. 사용자 테이블 (<code>users</code>)</strong></h3>
-
-필드명 | 데이터 타입 | 설명
--- | -- | --
-user_id | BIGINT (PK) | 사용자 ID (기본키)
-username | VARCHAR(50) | 사용자 이름
-password | VARCHAR(255) | 암호화된 비밀번호
-email | VARCHAR(100) | 이메일 주소
-phone_number | VARCHAR(20) | 전화번호
-user_role | ENUM('ROLE_USER', 'ROLE_ADMIN') | 사용자 역할
-trust_score | FLOAT | 신뢰도 점수
-
-
-<hr>
-<!-- notionvc: 73dde935-7707-40ee-a4ed-bab8fdbb005a --><!--EndFragment-->
-</body>
-</html>
