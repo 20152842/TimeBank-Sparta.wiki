@@ -3,31 +3,31 @@
 # 🚀 JMeter 성능 테스트 리포트
 
 ## 📌 테스트 개요
-- **테스트 목적**: (예: API 응답 속도 측정, 부하 테스트, 임계치 확인 등)
-- **테스트 대상**: `https://api.example.com/v1/order`
-- **테스트 일자**: YYYY-MM-DD
-- **담당자**: 홍길동
+- **테스트 목적**: API 처리량 측정
+- **테스트 대상**: `POST /api/v1/reviews` -> `GET /api/v1/reviews/${id}` -> `PATCH /api/v1/reviews/${id}`
+- **테스트 일자**: 2025-04-24
+- **담당자**: 유남규
 
 ---
 
 ## 🧩 테스트 시나리오
 | 시나리오 ID | 설명                             | 요청 수 | 동시 사용자 수 | 반복 횟수 |
 |-------------|----------------------------------|---------|----------------|------------|
-| TC001       | 로그인 후 주문 생성 API 호출     | 1,000   | 100            | 10         |
-| TC002       | 서비스 목록 조회 API 부하 테스트 | 2,000   | 200            | 5          |
+| TC001       | 리뷰 작성     | 1,000   | 100            | 1         |
+| TC002       | 리뷰 조회 | 1,000   | 100            | 1         |
+| TC003       | 리뷰 수정 | 1,000   | 100            | 1         |
+
 
 ---
 
 ## ⚙️ 테스트 설정 (JMeter 설정)
 - **Thread Group**:
   - Number of Threads (users): 100
-  - Ramp-Up Period: 30s
+  - Ramp-Up Period: 1s
   - Loop Count: 10
 - **HTTP Request Defaults**:
-  - Server Name or IP: `api.example.com`
-  - Protocol: `https`
-- **CSV Data Set Config** (optional):
-  - Login 정보 등 테스트 계정 활용 시
+  - Server Name or IP: `localhost:8080`
+  - Protocol: `http`
 
 ---
 ## 🧪 테스트 결과 요약
