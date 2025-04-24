@@ -114,17 +114,24 @@ message | TEXT | 알림 메시지
 is_read | BOOLEAN | 읽음 여부
 
 
-<hr>
-<h2>📌 <strong>테이블 구조 요약</strong></h2>
-<h3><strong>1. 사용자 테이블 (<code>users</code>)</strong></h3>
 
-필드명 | 데이터 타입 | 설명
--- | -- | --
-user_id | BIGINT (PK) | 사용자 ID (기본키)
-username | VARCHAR(50) | 사용자 이름
-password | VARCHAR(255) | 암호화된 비밀번호
-email | VARCHAR(100) | 이메일 주소
-phone_number | VARCHAR(20) | 전화번호
-user_role | ENUM('ROLE_USER', 'ROLE_ADMIN') | 사용자 역할
-trust_score | FLOAT | 신뢰도 점수
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
