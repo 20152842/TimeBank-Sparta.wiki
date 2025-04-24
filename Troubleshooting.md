@@ -1,5 +1,5 @@
 # 🔧 트러블슈팅 항목
 
- - https://github.com/TimeBank-Sparta/TimeBank/wiki/test1
+ - [Redis](https://github.com/TimeBank-Sparta/TimeBank/wiki/Troubleshooting-Redis)
 
- - https://github.com/TimeBank-Sparta/TimeBank/wiki/test2
+ - [Kafka](https://github.com/TimeBank-Sparta/TimeBank/wiki/Troubleshooting-Kafka)
