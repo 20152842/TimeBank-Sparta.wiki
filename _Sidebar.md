@@ -31,7 +31,7 @@
 
 ## 🧠 회고 & 회의록
 - [[팀 회고|Retrospective]]
-- [[회의록 목록|Meeting-Notes]]
+- [[Daily Scrum|Daily Scrum]]
 
 ## 📁 기타
 - [[용어 정리|Glossary]]
