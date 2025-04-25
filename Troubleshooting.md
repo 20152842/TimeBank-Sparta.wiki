@@ -1,1 +1,1 @@
-- [동시성 이슈 및 데드락 발생](https://github.com/TimeBank-Sparta/TimeBank/wiki/동시성 이슈 및 데드락 발생)
+- [동시성 이슈 및 데드락 발생](https://github.com/TimeBank-Sparta/TimeBank/wiki/%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%9D%B4%EC%8A%88-%EB%B0%8F-%EB%8D%B0%EB%93%9C%EB%9D%BD-%EB%B0%9C%EC%83%9D)
