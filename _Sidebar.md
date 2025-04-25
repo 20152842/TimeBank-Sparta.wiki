@@ -31,7 +31,7 @@
 - [[트러블슈팅 목록|Troubleshooting]]
 - [[예시: Redis 오류|Troubleshooting-Redis]]
 - [[예시: Kafka 이슈|Troubleshooting-Kafka]]
-- [[동시성 이슈 및 데드락 발생|Troubleshooting-dead]]
+- [[동시성 이슈 및 데드락 발생|동시성 이슈 및 데드락 발생]]
 
 ## 🧠 회고 & 회의록
 - [[팀 회고|Retrospective]]
