@@ -32,6 +32,7 @@
 - [[예시: Redis 오류|Troubleshooting-Redis]]
 - [[예시: Kafka 이슈|Troubleshooting-Kafka]]
 - [[동시성 이슈 및 데드락 발생|동시성 이슈 및 데드락 발생]]
+- [[Kafka 성능 개선을 위한 멀티스레드 전략|Kafka 성능 개선을 위한 멀티스레드 전략]]
 
 ## 🧠 회고 & 회의록
 - [[팀 회고|Retrospective]]
